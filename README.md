@@ -1,6 +1,4 @@
-Here is a clean and simple `README.md` file for your project:
 
----
 
 # Handwritten Digit Recognition using CNN
 
@@ -117,6 +115,4 @@ Possible enhancements:
 * Convert to a desktop executable
 * Deploy as a web application
 
----
 
-This project demonstrates a complete pipeline from model training to real-time handwritten digit prediction using a graphical interface.
